@@ -1,0 +1,17 @@
+.emoji-card {
+  margin: 10px;
+}
+
+.emoji-button {
+  background-color: #ffffff33;
+  border: 2px solid #ffffff55;
+  border-radius: 12px;
+  width: 100px;
+  height: 100px;
+  cursor: pointer;
+  outline: none;
+}
+
+.emoji-img {
+  width: 60px;
+}

@@ -1,0 +1,31 @@
+/* Write your code here. */
+.result-container {
+  background-color: #ffffff;
+  border-radius: 15px;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+}
+
+.text-section {
+  margin-right: 20px;
+  text-align: center;
+}
+
+.score {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.result-img {
+  width: 150px;
+}
+
+button {
+  background-color: #ffce27;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  outline: none;
+}

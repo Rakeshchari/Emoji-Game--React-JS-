@@ -1,0 +1,19 @@
+/* Write your code here. */
+.emoji-game-container {
+  min-height: 100vh;
+  background: linear-gradient(to right, #9796f0, #fbc7d4);
+}
+
+.game-content {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.emoji-list {
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 0;
+}

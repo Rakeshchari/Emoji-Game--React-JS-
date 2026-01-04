@@ -1,0 +1,28 @@
+.nav-bar {
+  background-color: #ffffff33;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 40px;
+  margin-right: 10px;
+}
+
+.title {
+  color: white;
+}
+
+.score-container {
+  display: flex;
+  gap: 20px;
+  color: white;
+  font-weight: bold;
+}
